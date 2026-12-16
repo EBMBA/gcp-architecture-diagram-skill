@@ -57,7 +57,7 @@ ln -s ~/src/gcp-architecture-diagram-skill/skills/gcp-architecture-diagram ~/.cl
 python3 ~/.claude/skills/gcp-architecture-diagram/scripts/gcp_drawio.py fetch
 ```
 
-Requirements: Python 3.9+ (standard library only). For exports: [draw.io desktop](https://github.com/jgraph/drawio-desktop/releases)
+Requirements: Python 3.10+ (standard library only). For exports: [draw.io desktop](https://github.com/jgraph/drawio-desktop/releases)
 (`brew install --cask drawio` on macOS); set `DRAWIO_BIN` if it is not on a standard path.
 
 Then ask your agent things like *"Draw a GCP architecture for a Cloud Run API with Cloud SQL and a

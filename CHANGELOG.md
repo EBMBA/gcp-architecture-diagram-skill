@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- Python 3.10 is now the minimum supported version (Python 3.9 is end of life and no longer
+  available on GitHub's current Ubuntu runner). CI tests 3.10 and 3.13 without fail-fast.
+
 ## [0.2.0] - 2026-10-19
 
 ### Changed

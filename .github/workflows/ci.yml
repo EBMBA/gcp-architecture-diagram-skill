@@ -13,8 +13,9 @@ jobs:
     env:
       SKILL: skills/gcp-architecture-diagram
     strategy:
+      fail-fast: false
       matrix:
-        python: ["3.9", "3.13"]
+        python: ["3.10", "3.13"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

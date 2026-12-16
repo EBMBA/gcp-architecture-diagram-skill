@@ -11,7 +11,7 @@ python3 skills/gcp-architecture-diagram/scripts/gcp_drawio.py fetch      # downl
 python3 -m unittest discover -s tests
 ```
 
-No dependencies beyond the Python 3.9+ standard library.
+No dependencies beyond the Python 3.10+ standard library.
 
 The installable skill is **`skills/gcp-architecture-diagram/`** only (that folder is what users get). Keep repo-only files
 (docs, tests, CI, images) outside it; CI fails if anything else appears there. Paths below are relative
